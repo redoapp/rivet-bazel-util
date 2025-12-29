@@ -1,3 +1,5 @@
+Deprecated. See [bazel-util](https://github.com/redoapp/bazel-util).
+
 # Bazel Util
 
 Bazel utilities
